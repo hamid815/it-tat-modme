@@ -1,0 +1,221 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+
+  background-color: rgb(245, 249, 253);
+}
+.container{
+  max-width: 1500px;
+}
+header{
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 5px 3px 5px rgb(195, 195, 195);
+  padding: 5px 30px;
+}
+header img{
+  width: 70px;
+  border-radius: 50%;
+}
+header div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.ligh_mode {
+  cursor: pointer;
+  padding: 5px 15px;
+  font-size: 15px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  background-color: #000000;
+  /* filter: drop-shadow(0px 0px 4px cyan); */
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+header input{
+    padding: 17px 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ebebeb;
+}
+header h3{
+  cursor: pointer;
+}
+nav{
+  position: fixed;
+  top: 84px;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  background-color: #fff;
+  box-shadow: 5px 3px 5px rgb(195, 195, 195);
+
+}
+nav i{
+  font-size: 25px;
+  color: #3b3737;
+}
+nav>div{
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: center;
+cursor: pointer;
+  margin-top: 30px;
+}
+.tech i{
+  color: blue;
+  /* font-size: 15px; */
+}
+.nav-link{
+   display: grid;
+  grid-template-columns: 1fr;
+  text-align: center;
+cursor: pointer;
+}
+.settingModal{
+  padding-top: 30px;
+  position: fixed;
+  top: 84px;
+  left: 117px;
+  bottom: 0;
+  width: 150px;
+  z-index: 100;
+  background-color: #fff;
+  box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.251);
+  /* animation: slideInLeft 2s ease-out forwards; */
+}
+.settingModal i{
+  margin: 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.settingModal i:hover{
+  color: blue;
+}
+
+.teacherCont{
+    margin-left: 150px;
+    margin-top: 120px;
+}
+
+.teachershead{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.addnew{
+    background-color: rgb(29, 44, 186);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+.addnew:hover{
+    background-color: blue;
+}
+.teachers{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 15px;
+}
+.teachers>div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border-radius: 5px;
+    background-color: #fff;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.188);
+}
+/* Modal overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 50vh;
+  background: #fefefe;
+  box-shadow: -3px 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+/* Modal content ichida inputlar */
+.modalContent label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.modalContent input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Modal tugmalar */
+.modalButtons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modalButtons button {
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 15px;
+}
+
+.modalButtons button:first-child {
+  background-color: green;
+  color: white;
+}
+
+.modalButtons button:last-child {
+  background-color: #ff1100;
+  color: white;
+}
+
+
+/* ? */
+.darkMode header, .darkMode nav{
+  background-color: #000000;
+  color: #fff;
+}
+.darkMode{
+  background-color: #060027;
+}
+.darkMode button{
+  background-color: #fff;
+  color: #000000;
+}
+
+.darkMode i{
+  color: #fff;
+}

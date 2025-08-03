@@ -1,0 +1,256 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+
+  background-color: rgb(245, 249, 253);
+}
+.container{
+  max-width: 1500px;
+}
+header{
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 5px 3px 5px rgb(195, 195, 195);
+  padding: 5px 30px;
+}
+header img{
+  width: 70px;
+  border-radius: 50%;
+}
+header div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+header input{
+    padding: 7px 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ebebeb;
+}
+header h3{
+  cursor: pointer;
+}
+nav{
+  position: fixed;
+  top: 84px;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  background-color: #fff;
+  box-shadow: 5px 3px 5px rgb(195, 195, 195);
+}
+nav i{
+  font-size: 25px;
+  color: #3b3737;
+}
+nav>div{
+  display: grid;
+  grid-template-columns: 1fr;
+  text-align: center;
+cursor: pointer;
+  margin-top: 30px;
+}
+nav Link{
+  text-decoration: none;
+  color: #3b3737;
+  border-bottom: none;
+  
+}
+.nav-link{
+    text-decoration: none;
+    color: #060606;
+    font-size: 16px;
+}
+.leadesHero{
+    margin-left: 150px;
+    margin-top: 120px;
+}
+
+
+.teachers_new>div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border-radius: 5px;
+    /* background-color: #ffffff00; */
+    /* box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.188); */
+    border: none;
+}
+.leadsInfo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: center;
+}
+.leadsInfo>div{
+    background-color: #fff;
+    box-shadow: 0px 0px 7px rgb(195, 195, 195);
+    border-radius: 3px;
+    width: 190px;
+    height: 150px;
+    padding: 30px;
+}
+.leadsInfo h2{
+    color: rgb(65, 65, 255);
+}
+.leadsInfo h4{
+    /* color: rgb(100, 100, 100); */
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+.openSchidule{
+  width: 70px;
+  height: 30px;
+  padding: 5px 10px;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  background-color: rgb(1, 94, 225);
+}
+.openSchidule:active{
+  transform: scale(1.05);
+}
+.schidule{
+    background-color: #fff;
+    margin-top: 20px;
+    padding: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.422);
+    border-radius: 5px;
+}
+.schiduleHeader,.schiduleHeader>div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dars{
+    display: flex;
+    margin-top: 30px;
+    transition: all 0.3s ease-in-out;
+    animation: fadeIn 0.3s ease-in-out;
+    border-radius: 5px;
+}
+.rooms{
+    width: 30%;
+}
+.rooms>div{
+    padding: 20px;
+    border: 1px solid rgb(200, 200, 200);
+}
+.lessons{
+    width: 70%;
+}
+.times{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.times>div{
+    padding: 10px 10px;
+    background-color: #d3d3d3;
+    width: 90%;
+}
+.td{
+    display: flex;
+    justify-content: space-between;
+}
+.td>div{
+    border: 1px solid rgb(179, 187, 245);
+    padding: 16px 20px;
+    width: 100%;
+    align-items: start;
+}
+.aqua{
+  background-color: aqua;
+}
+.blue{
+  background-color: rgb(120, 120, 255);
+}
+.green{
+  background-color: rgb(59, 248, 59);
+}
+/* Modal overlay o'ng tomonda */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100vh;
+  background: #fefefe;
+  box-shadow: -3px 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+/* Modal inputlar */
+.modalContent label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.modalContent input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Modal tugmalar */
+.modalButtons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modalButtons button {
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+.modalButtons button:first-child {
+  background-color: #4caf50;
+  color: white;
+}
+
+.modalButtons button:last-child {
+  background-color: #f44336;
+  color: white;
+}
+
+@keyframes fadeIn{
+  from {
+    opacity: 0;transform: scale(0.9);
+  }
+  to{
+    opacity: 1;transform: scale(1);
+  }
+
+}
